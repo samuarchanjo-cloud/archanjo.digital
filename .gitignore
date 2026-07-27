@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.vercel/
+*.log
+
+# Source master is kept locally; the optimized web version lives in public/.
+IMG_2155.MOV
